@@ -36,8 +36,8 @@ Pendant 3 ans d'alternance chez **Sopra Steria**, pour la DSI Matériel de la **
 | **Analyse de fiches techniques par LLM** (PFE TILT) | Extraction de PDF hétérogènes, analyse par LLM et rapprochement avec l'inventaire | **85 à 95 %** de précision, **< 30 s** par fiche | Python, Qwen, FAISS, FastAPI, React |
 | **Vision Transformer vs CNN** | Comparaison ViT / ResNet-152 en transfert d'apprentissage sur 18 classes | Étude comparative reproductible | PyTorch, Hugging Face |
 | **Détection d'anomalies géoradar** | Détection non supervisée de décollements de chaussée sur B-scans | Détection par auto-encodeur | TensorFlow / Keras, scikit-learn |
-| **Classification et régression LIDAR** | Type de surface et altitude sur un nuage de 16,5 millions de points | R² de 0,89 en régression | LightGBM, XGBoost, pandas |
-| **Agent IA hôtelier** (24H du Code) | Agent conversationnel développé en trinôme en 24 h | Prototype fonctionnel | LangChain, Mistral, API REST |
+| [**Classification et régression LIDAR**](https://github.com/Gjuuuy/ProjetML_Classification_Regression_LiDAR) | Type de surface et altitude sur un nuage de 16,5 millions de points | R² de 0,89 en régression | LightGBM, XGBoost, pandas |
+| [**Agent IA hôtelier**](https://github.com/Gjuuuy/24hDuCode_2025) (24H du Code) | Agent conversationnel développé en trinôme en 24 h | Prototype fonctionnel | LangChain, Mistral, API REST |
 
 > Le code de mon alternance chez Sopra Steria / SNCF est confidentiel : il n'est pas publié ici.
 
