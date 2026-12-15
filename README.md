@@ -40,7 +40,3 @@ Pendant 3 ans d'alternance chez **Sopra Steria**, pour la DSI Matériel de la **
 | [**Agent IA hôtelier**](https://github.com/Gjuuuy/24hDuCode_2025) (24H du Code) | Agent conversationnel développé en trinôme en 24 h | Prototype fonctionnel | LangChain, Mistral, API REST |
 
 > Le code de mon alternance chez Sopra Steria / SNCF est confidentiel : il n'est pas publié ici.
-
-## Activité
-
-![Langages les plus utilisés](https://github-readme-stats.vercel.app/api/top-langs/?username=Gjuuuy&layout=compact&hide_border=true)
